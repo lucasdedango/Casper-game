@@ -1,0 +1,14 @@
+java.sql.SQLException: Column 'ornement' not found.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:129)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:89)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:63)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.findColumn(ResultSetImpl.java:581)
+	at com.mysql.cj.jdbc.result.ResultSetImpl.getInt(ResultSetImpl.java:843)
+	at com.zaxxer.hikari.pool.HikariProxyResultSet.getInt(HikariProxyResultSet.java)
+	at soufix.database.passive.data.PlayerData.load(PlayerData.java:68)
+	at soufix.game.World.createWorld(World.java:576)
+	at soufix.main.Main.start(Main.java:123)
+	at soufix.main.Main.main(Main.java:107)
+Exception in thread "Thread-0" java.lang.NullPointerException: Cannot invoke "soufix.game.GameServer.setState(int)" because "soufix.main.Main.gameServer" is null
+	at soufix.main.Main$1.run(Main.java:65)

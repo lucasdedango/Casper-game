@@ -1,0 +1,10 @@
+java.lang.NullPointerException: Cannot read field "resultSet" because "result" is null
+	at soufix.database.active.data.WorldEntityData.load(WorldEntityData.java:25)
+	at soufix.database.active.data.WorldEntityData.<init>(WorldEntityData.java:17)
+	at soufix.database.active.DynamicsDatabase.initializeData(DynamicsDatabase.java:195)
+	at soufix.database.active.DynamicsDatabase.initializeConnection(DynamicsDatabase.java:233)
+	at soufix.database.Database.launchDatabase(Database.java:18)
+	at soufix.main.Main.start(Main.java:119)
+	at soufix.main.Main.main(Main.java:107)
+Exception in thread "Thread-0" java.lang.NullPointerException: Cannot invoke "soufix.game.GameServer.setState(int)" because "soufix.main.Main.gameServer" is null
+	at soufix.main.Main$1.run(Main.java:65)

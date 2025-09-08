@@ -1,0 +1,10 @@
+[14 : 37 : 58] : Starting logger..
+[14 : 37 : 58] : Error statics database PlayerData load : Column 'ornement' not found.
+[14 : 42 : 41] : Starting logger..
+[14 : 42 : 41] : Error statics database PlayerData add : Parameter index out of range (24 > number of parameters, which is 22).
+[14 : 42 : 48] : Error statics database PlayerData add : Parameter index out of range (24 > number of parameters, which is 22).
+[16 : 26 : 01] : Starting logger..
+[16 : 26 : 01] : Error statics database GuildData load : Column 'anuncio' not found.
+[16 : 26 : 05] : Starting logger..
+[16 : 26 : 05] : Error statics database GuildData load : Column 'anuncio' not found.
+[16 : 26 : 06] : Error statics database GuildData load : Column 'anuncio' not found.

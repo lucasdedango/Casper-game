@@ -1,0 +1,6 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "soufix.database.passive.data.TiendaCategoriaData.loadCategoria()" because the return value of "soufix.database.passive.StaticsDatabase.getCategoriaData()" is null
+	at soufix.game.World.createWorld(World.java:664)
+	at soufix.main.Main.start(Main.java:123)
+	at soufix.main.Main.main(Main.java:107)
+Exception in thread "Thread-0" java.lang.NullPointerException: Cannot invoke "soufix.game.GameServer.setState(int)" because "soufix.main.Main.gameServer" is null
+	at soufix.main.Main$1.run(Main.java:65)

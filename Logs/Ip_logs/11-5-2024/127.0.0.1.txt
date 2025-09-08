@@ -1,0 +1,662 @@
+0:6:47: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:6:47: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:6:47: [GAME] Account=iop Character=Null [PACKET] =AV
+0:6:47: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:6:47: [GAME] Account=iop Character=Null [PACKET] =AL
+0:6:47: [GAME] Account=iop Character=Null [PACKET] =Af
+0:6:48: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:6:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:6:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:6:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+0:6:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:6:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:6:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+0:6:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+0:6:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:6:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:6:55: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:6:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+16
+0:7:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|1
+0:7:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:7:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|999999
+0:7:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:7:17: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|9999999
+0:7:17: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:10:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+0:10:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =bf50
+0:10:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wT
+0:10:19: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+0:10:19: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =zv
+0:10:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wL
+0:10:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+0:10:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+0:10:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+0:10:51: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Od148|9999999
+0:10:51: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:10:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Od147|999999
+0:10:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:10:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Od131|1
+0:10:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:29:3: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =AV
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =AL
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =Af
+0:29:3: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:29:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:29:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:29:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+0:29:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:29:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:29:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:29:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:29:8: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+23
+0:29:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+16
+0:29:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|1000000
+0:29:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:29:18: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+0:29:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =mb2411
+0:29:31: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Od131|1000000
+0:29:31: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:29:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:29:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:29:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+16
+0:29:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|9999999
+0:29:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:33:55: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =AV
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =AL
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =Af
+0:33:55: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:33:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:33:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:33:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp5|5|50
+0:33:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:33:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:33:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:33:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:34:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+18
+0:34:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+16
+0:34:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|101
+0:34:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbb2411|100
+0:34:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:34:19: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:34:19: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+0:34:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:34:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+0:34:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Od131|100
+0:34:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:39:46: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:39:46: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:39:46: [GAME] Account=iop Character=Null [PACKET] =AV
+0:39:46: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:39:46: [GAME] Account=iop Character=Null [PACKET] =AL
+0:39:46: [GAME] Account=iop Character=Null [PACKET] =Af
+0:39:47: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:39:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:39:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:39:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp4|5|50
+0:39:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:39:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:39:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+0:39:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:39:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:39:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+0:39:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+0:39:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+0:39:55: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+0:39:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+0:39:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+0:40:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wv
+0:40:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+0:40:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+0:40:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:40:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+0:40:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+0:40:18: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:43:29: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:43:44: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:43:44: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:43:44: [GAME] Account=iop Character=Null [PACKET] =AV
+0:43:44: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:43:44: [GAME] Account=iop Character=Null [PACKET] =AL
+0:43:44: [GAME] Account=iop Character=Null [PACKET] =Af
+0:43:45: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:43:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:43:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:43:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:43:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:43:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:43:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+0:44:18: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+0:44:24: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:44:24: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:44:24: [GAME] Account=iop Character=Null [PACKET] =AV
+0:44:24: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:44:24: [GAME] Account=iop Character=Null [PACKET] =AL
+0:44:24: [GAME] Account=iop Character=Null [PACKET] =Af
+0:44:25: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:44:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:44:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:44:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:44:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:44:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:47:53: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =AV
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =AL
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =Af
+0:47:53: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:47:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:47:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:47:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:47:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:47:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:47:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+0:47:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+0:47:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+0:47:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+0:47:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+0:47:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+0:48:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wv
+0:48:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+0:48:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+0:48:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+0:48:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+0:48:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+0:48:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+0:48:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+0:48:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+0:48:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+0:48:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+0:48:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+0:48:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+0:48:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:49:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+0:49:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:49:37: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =AV
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =AL
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =Af
+0:49:37: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:49:37: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:49:37: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:49:38: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:49:38: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:49:38: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:49:38: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+0:49:39: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:49:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+0:49:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+0:49:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+0:49:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+0:49:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+0:49:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp7|12|50
+0:49:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+0:50:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAsend kbo
+0:50:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAsend kb+
+0:50:17: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BArkethop
+0:50:29: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+0:50:35: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:50:35: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:50:35: [GAME] Account=iop Character=Null [PACKET] =AV
+0:50:35: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:50:35: [GAME] Account=iop Character=Null [PACKET] =AL
+0:50:35: [GAME] Account=iop Character=Null [PACKET] =Af
+0:50:36: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:50:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:50:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:50:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:50:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:50:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:55:46: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:55:46: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:55:46: [GAME] Account=iop Character=Null [PACKET] =AV
+0:55:46: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:55:46: [GAME] Account=iop Character=Null [PACKET] =AL
+0:55:46: [GAME] Account=iop Character=Null [PACKET] =Af
+0:55:47: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+0:55:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+0:55:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+0:55:58: [GAME] Account=Null Character=Null [PACKET] =AT4
+0:55:58: [GAME] Account=iop Character=Null [PACKET] =Ak0
+0:55:58: [GAME] Account=iop Character=Null [PACKET] =AV
+0:55:58: [GAME] Account=iop Character=Null [PACKET] =Agfr
+0:55:58: [GAME] Account=iop Character=Null [PACKET] =AL
+0:55:58: [GAME] Account=iop Character=Null [PACKET] =Af
+0:55:59: [GAME] Account=iop Character=Null [PACKET] =AS7
+0:55:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+0:55:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+0:55:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+0:55:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+0:55:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:0:52: [GAME] Account=Null Character=Null [PACKET] =AT4
+1:0:52: [GAME] Account=iop Character=Null [PACKET] =Ak0
+1:0:52: [GAME] Account=iop Character=Null [PACKET] =AV
+1:0:52: [GAME] Account=iop Character=Null [PACKET] =Agfr
+1:0:52: [GAME] Account=iop Character=Null [PACKET] =AL
+1:0:52: [GAME] Account=iop Character=Null [PACKET] =Af
+1:0:53: [GAME] Account=iop Character=Null [PACKET] =AS7
+1:0:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+1:0:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+1:0:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+1:0:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:0:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:0:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+1:0:55: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:0:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:0:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+1:0:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+1:0:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+1:1:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+1:1:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wv
+1:1:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wv
+1:1:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+1:1:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =bf50
+1:1:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+1:1:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =bf50
+1:1:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+1:1:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+1:1:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+1:1:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+1:1:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+1:1:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+1:1:8: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+1:1:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+1:1:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+1:1:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+1:1:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+1:1:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+1:1:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+1:1:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =bf50
+1:1:16: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+1:1:16: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+1:1:17: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:1:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO+124|1
+1:1:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO+114|1
+1:1:20: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO+115|1
+1:1:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO+122|1
+1:1:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO-
+1:1:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO-124|1
+1:1:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO-114|1
+1:1:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO-115|1
+1:1:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EMO-122|1
+1:1:30: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:1:31: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:1:32: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+1:1:35: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+1:1:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+1:1:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+1:1:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BASET_STATS_OBJETO 29 70#a#0#0#0d0+10,b0#f#0#0#0d0+15,73#5#0#0#0d0+5,d4#a#0#0#0d0+10,d5#a#0#0#0d0+10,b6#1#0#0#0d0+1,77#32#0#0#0d0+50,8a#14#0#0#0d0+20,7c#1e#0#0#0d0+30,7d#12c#0#0#0d0+300,ae#12c#0#0#0d
+1:1:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =!P
+1:2:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+1:2:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+12
+1:17:20: [GAME] Account=Null Character=Null [PACKET] =AT4
+1:17:20: [GAME] Account=iop Character=Null [PACKET] =Ak0
+1:17:20: [GAME] Account=iop Character=Null [PACKET] =AV
+1:17:20: [GAME] Account=iop Character=Null [PACKET] =Agfr
+1:17:20: [GAME] Account=iop Character=Null [PACKET] =AL
+1:17:20: [GAME] Account=iop Character=Null [PACKET] =Af
+1:17:21: [GAME] Account=iop Character=Null [PACKET] =AS7
+1:17:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+1:17:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+1:17:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp5|5|50
+1:17:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:17:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+1:17:22: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:17:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+1:17:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+1:17:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:17:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+1:17:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:17:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+1:17:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:19:11: [GAME] Account=Null Character=Null [PACKET] =AT4
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =Ak0
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =AV
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =Agfr
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =AL
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =Af
+1:19:11: [GAME] Account=iop Character=Null [PACKET] =AS7
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:19:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir742;556;0
+1:19:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+1:20:42: [GAME] Account=Null Character=Null [PACKET] =AT4
+1:20:42: [GAME] Account=iop Character=Null [PACKET] =Ak0
+1:20:42: [GAME] Account=iop Character=Null [PACKET] =AV
+1:20:42: [GAME] Account=iop Character=Null [PACKET] =Agfr
+1:20:42: [GAME] Account=iop Character=Null [PACKET] =AL
+1:20:42: [GAME] Account=iop Character=Null [PACKET] =Af
+1:20:43: [GAME] Account=iop Character=Null [PACKET] =AS7
+1:20:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+1:20:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+1:20:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+1:20:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:20:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:20:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir742;556;0
+1:20:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+1:22:46: [GAME] Account=Null Character=Null [PACKET] =AT4
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =Ak0
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =AV
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =Agfr
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =AL
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =Af
+1:22:46: [GAME] Account=iop Character=Null [PACKET] =AS7
+1:22:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+1:22:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+1:22:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+1:22:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:22:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+1:22:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir742;556;0
+1:22:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+1:22:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+1:22:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:22:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+1:22:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+1:23:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+2:34:41: [GAME] Account=Null Character=Null [PACKET] =AT4
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =Ak0
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =AV
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =Agfr
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =Ai3nkhPfhH6NjTj5u0vIp5Avox1lFQpfwoF00trtK2zn6SBVJNrWoVnQE7AcLwSzGh51aN53gzRsZasRSI4dy5AIoXQMvV62Yfn1nxMpSyFCfAHkgxTcDlnYl4Lvm1GiXqbWaqNzYGT13jhxYSkJqCQmOpZgkWtuxaCDOJJKFsXahD7m7w2Rsrrn8olx5A2a9rkQ5PDgKlx6B1AKAFSOPT8Tz6
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =VZ1.39.5
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =AL
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =Af
+2:34:41: [GAME] Account=iop Character=Null [PACKET] =AS7
+2:34:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+2:34:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+2:34:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+2:34:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ks50
+2:34:41: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:34:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+2:34:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;1009;0
+2:34:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;1009;0
+2:34:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GA001ddRcei
+2:34:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GKK0
+2:34:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:49: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:34:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:34:51: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:34:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BM*|.ornement|
+2:34:53: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XDT
+2:34:54: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:35:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZSC1|test|1|56,0;34,1;52,2;55,3;51,4;54,5;29,6;50,7;53,8;58,9;60,10;61,11;62,12;59,13;57,14
+2:35:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZSU1
+2:35:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:16: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:16: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:22: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAsave
+2:35:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAexit
+2:35:42: [GAME] Account=Null Character=Null [PACKET] =AT4
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =Ak0
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =AV
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =Agfr
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =Ai3nkhPfhH6NjTj5u0vIp5Avox1lFQpfwoF00trtK2zn6SBVJNrWoVnQE7AcLwSzGh51aN53gzRsZasRSI4dy5AIoXQMvV62Yfn1nxMpSyFCfAHkgxTcDlnYl4Lvm1GiXqbWaqNzYGT13jhxYSkJqCQmOpZgkWtuxaCDOJJKFsXahD7m7w2Rsrrn8olx5A2a9rkQ5PDgKlx6B1AKAFSOPT8Tz6
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =VZ1.39.5
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =AL
+2:35:42: [GAME] Account=iop Character=Null [PACKET] =Af
+2:35:43: [GAME] Account=iop Character=Null [PACKET] =AS7
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ks50
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:35:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+2:36:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:36:21: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wg
+2:36:24: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wg
+2:36:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =FL
+2:36:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =CWJ
+2:36:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =CWV
+2:36:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =QL
+2:36:33: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Cb
+2:36:33: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =CB
+2:36:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GP*
+2:36:37: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GP-
+2:36:37: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+2:36:44: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XDT
+2:36:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BM*|.ornement|
+2:36:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:36:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:37:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:38:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:38:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:38:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:38:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kbo
+2:38:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:38:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BM*|.ornement|
+2:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XDT
+2:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+2:38:24: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+16:30:32: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:30:32: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:30:32: [GAME] Account=iop Character=Null [PACKET] =AV
+16:30:32: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:30:32: [GAME] Account=iop Character=Null [PACKET] =AL
+16:30:32: [GAME] Account=iop Character=Null [PACKET] =Af
+16:30:33: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:30:33: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:30:33: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:30:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp4|5|50
+16:30:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:30:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:30:34: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:30:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GA001bfeaffbfucfX
+16:30:37: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GKK0
+16:30:38: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+16:30:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+16:30:43: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:30:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+16:30:52: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:30:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+16:30:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+16:30:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD7
+16:30:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EHT104
+16:30:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =EV
+16:32:45: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =AV
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =AL
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =Af
+16:32:45: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp4|5|50
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:32:45: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:34:25: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:34:25: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:34:25: [GAME] Account=iop Character=Null [PACKET] =AV
+16:34:25: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:34:25: [GAME] Account=iop Character=Null [PACKET] =AL
+16:34:25: [GAME] Account=iop Character=Null [PACKET] =Af
+16:34:26: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:34:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:36:40: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:36:40: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:36:40: [GAME] Account=iop Character=Null [PACKET] =AV
+16:36:40: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:36:40: [GAME] Account=iop Character=Null [PACKET] =AL
+16:36:40: [GAME] Account=iop Character=Null [PACKET] =Af
+16:36:42: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:36:42: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:36:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+16:36:57: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:36:57: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:36:57: [GAME] Account=iop Character=Null [PACKET] =AV
+16:36:57: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:36:57: [GAME] Account=iop Character=Null [PACKET] =AL
+16:36:57: [GAME] Account=iop Character=Null [PACKET] =Af
+16:36:58: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:36:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:36:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:36:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+16:36:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:36:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:38:11: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:38:11: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:38:11: [GAME] Account=iop Character=Null [PACKET] =AV
+16:38:11: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:38:11: [GAME] Account=iop Character=Null [PACKET] =AL
+16:38:11: [GAME] Account=iop Character=Null [PACKET] =Af
+16:38:12: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+16:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:38:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:38:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:38:18: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kb+undefined
+16:38:23: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =AV
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =AL
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =Af
+16:38:23: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:38:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:38:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:38:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp2|5|50
+16:38:23: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:38:24: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:38:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp4|6|50
+16:40:25: [GAME] Account=Null Character=Null [PACKET] =AT4
+16:40:25: [GAME] Account=iop Character=Null [PACKET] =Ak0
+16:40:25: [GAME] Account=iop Character=Null [PACKET] =AV
+16:40:25: [GAME] Account=iop Character=Null [PACKET] =Agfr
+16:40:25: [GAME] Account=iop Character=Null [PACKET] =AL
+16:40:25: [GAME] Account=iop Character=Null [PACKET] =Af
+16:40:26: [GAME] Account=iop Character=Null [PACKET] =AS7
+16:40:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Af
+16:40:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GC1
+16:40:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp3|5|50
+16:40:26: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:40:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =GI
+16:40:27: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Ir1920;989;0
+16:40:30: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAsend kbo
+16:40:36: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BAreceved kbo
+16:40:46: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+16:40:47: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:40:48: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:40:50: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+16:40:56: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+16:40:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD3
+16:40:57: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+16:40:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD8
+16:41:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+16:41:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wC
+16:41:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =wv
+16:41:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+16:41:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZZ
+16:41:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+16:41:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =ZC
+16:41:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:41:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:41:25: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BASET_STATS_OBJETO 55 d2#a#0#0#0d0+10,73#6#0#0#0d0+6,d3#a#0#0#0d0+10,75#1#0#0#0d0+1,77#3c#0#0#0d0+60,8a#f#0#0#0d0+15,7c#28#0#0#0d0+40,7d#12c#0#0#0d0+300
+16:44:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =yy
+16:44:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:44:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =kP
+16:44:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+16:44:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =XD6
+16:44:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =BD
+16:48:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+16:58:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:8:58: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:18:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:28:59: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:39:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:49:0: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+17:59:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:9:1: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:19:2: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:29:3: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:39:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:49:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+18:59:4: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:9:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:19:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:29:5: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:39:6: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:49:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+19:59:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:9:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:19:7: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:29:8: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:39:8: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:49:8: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+20:59:9: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:9:10: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:19:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:29:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:39:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:49:11: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+21:59:12: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:9:13: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:19:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:29:14: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:39:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:49:15: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50
+22:59:16: [Game] Account=iop Character=Blue-Shot MAPID=6959  KAMAS=903916971 [PACKET] =Bp118|28|50

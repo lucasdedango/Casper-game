@@ -1,0 +1,7 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot read field "resultSet" because "result" is null
+	at soufix.database.active.data.ShortcutsData.load(ShortcutsData.java:25)
+	at soufix.game.World.createWorld(World.java:666)
+	at soufix.main.Main.start(Main.java:123)
+	at soufix.main.Main.main(Main.java:107)
+Exception in thread "Thread-0" java.lang.NullPointerException: Cannot invoke "soufix.game.GameServer.setState(int)" because "soufix.main.Main.gameServer" is null
+	at soufix.main.Main$1.run(Main.java:65)
